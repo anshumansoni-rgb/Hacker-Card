@@ -78,10 +78,9 @@ Overall I would rate this a 11/10 experience and would recommend every single te
 | PCB Manufacturing | [ZBOTIC](https://zbotic.in?utm_source=chatgpt.com) | $14.00 | [Website](https://zbotic.in?utm_source=chatgpt.com) |
 | 100nF Capacitor | Friend | Free | N/A |
 | NXP NT3H2111W0FT1X Chip | [Mouser India](https://www.mouser.in/en/ProductDetail/NXP-Semiconductors/NT3H2111W0FT1X?qs=5ptrxOxu%252BRZClHKQbf4S6Q==&utm_source=chatgpt.com) | $1.38 | [Product Page](https://www.mouser.in/en/ProductDetail/NXP-Semiconductors/NT3H2111W0FT1X?qs=5ptrxOxu%252BRZClHKQbf4S6Q==&utm_source=chatgpt.com) |
-| Shipping | Mouser + ZBOTIC | $12.84 | N/A |
+| Shipping | Mouser + ZBOTIC + Printing Legion | $12.84 | N/A |
 | Acrylic Side Panel | [Amazon](https://www.amazon.in/NEILL-Acrylic-Sheet-transparent-inches/dp/B0CRL2472S?utm_source=chatgpt.com) | $2.02 | [Product Page](https://www.amazon.in/NEILL-Acrylic-Sheet-transparent-inches/dp/B0CRL2472S?utm_source=chatgpt.com) |
 | 3D Case | Printing Legion | $3.00 | N/A |
-| | | | |
 | | | | |
 | **Total** | | **$33.24** | |
   
