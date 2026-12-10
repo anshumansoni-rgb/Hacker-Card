@@ -12,7 +12,7 @@
 
 ## About
 
-**About Myself**
+***About Myself***
 
 This was my first ever PCB project. I started with a simple NFC Hacker Card, which my friend suggested as the easiest way to begin. It acts as a wireless transmitting device that can be programmed using an NFC writer.
 
@@ -24,7 +24,7 @@ I feel like this is a pretty cool project. Imagine saying, "*I BUILT AN NFC CARD
 
 <img width="840" height="515" alt="image" src="https://github.com/user-attachments/assets/8a84bb83-5691-4f41-849c-2c26f91cdf97" />
 
-**Designing of the Card**
+***Designing of the Card***
 
 To make it look better and match my aesthetics, I added a few patent-ish designs/blueprints of tech stuff like a 3D printer, motherboard, car, and chip. This made the experience of building it from scratch even better. The designs look complex but weren't actually that hard to create or insert onto the PCB.
 
@@ -35,7 +35,7 @@ The schematic diagram shows how the components connect and which parts are used,
 <img width="1347" height="787" alt="image" src="https://github.com/user-attachments/assets/cb513c4f-1668-498a-8242-fce8f0faf3a3" />
 
 
-**Working Theory**
+***Working Theory***
 
 For anyone thinking, "*Yes, Anshuman, we get it that u built an NFC card all by yourself but what about the power and energy needs of the card, will it be safe or not?*"
 
