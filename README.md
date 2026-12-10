@@ -16,7 +16,7 @@
 
 This was my first ever PCB project. I started with a simple NFC Hacker Card, which my friend suggested as the easiest way to begin. It acts as a wireless transmitting device that can be programmed using an NFC writer.
 
-**Why I made this**
+***Why I made this***
 
 I wanted to create a payment card that redirects people to my payment details by scanning its QR code or tapping it against the back of their phone. If the redirection does not work, I may change its purpose to something else, perhaps redirecting people to my socials.
 
