@@ -143,7 +143,7 @@ Well, for the instructions on how you yourself could make this is as follows:
 | Shipping | Mouser + ZBOTIC + Printing Legion | $15.84 | N/A |
 | Acrylic Side Panel | Amazon | $2.02 | [Product Page](https://www.amazon.in/NEILL-Acrylic-Sheet-transparent-inches/dp/B0CRL2472S) |
 | 3D Case | Printing Legion | $3.00 | N/A |
-| **Total** | | **$33.24** | |
+| **Total** | | **$36.24** | |
  
 
 ## Credits
