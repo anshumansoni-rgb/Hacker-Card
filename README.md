@@ -136,7 +136,7 @@ Well, for the instructions on how you yourself could make this is as follows:
 ## Bill of Materials (BOM)
 
 | Item | Supplier / Source | Cost (USD) | Link |
-| :  | :  | :  | :  |
+|---|---|---:|---|
 | PCB Manufacturing | ZBOTIC | $14.00 | [Website](https://zbotic.in) |
 | 100nF Capacitor | Friend | Free | N/A |
 | NXP NT3H2111W0FT1X Chip | Mouser India | $1.38 | [Product Page](https://www.mouser.in/en/ProductDetail/NXP-Semiconductors/NT3H2111W0FT1X?qs=5ptrxOxu%252BRZClHKQbf4S6Q==) |
@@ -144,7 +144,6 @@ Well, for the instructions on how you yourself could make this is as follows:
 | Acrylic Side Panel | Amazon | $2.02 | [Product Page](https://www.amazon.in/NEILL-Acrylic-Sheet-transparent-inches/dp/B0CRL2472S) |
 | 3D Case | Printing Legion | $3.00 | N/A |
 | **Total** | | **$33.24** | |
-
  
 
 ## Credits
