@@ -7,7 +7,7 @@
 
 **Onshape Source:** [View 3D Model](https://cad.onshape.com/documents/5d954739c580830dd378c5d3/w/4db0d4aec6a6ace362a38c9a/e/05b9956443abda6b036d8768)
 
----
+
 
 
 ## About
@@ -84,7 +84,7 @@ Well, for the instructions on how you yourself could make this is as follows:
 
 - select PCBA if you dont want to assemble it yourself (Which you should as it would give you some experience and order the PCB... after waiting a bit you would be having a functional NFC card in your hands!!!
 
----
+ 
 
 ## Project Gallery
 
@@ -136,7 +136,7 @@ Well, for the instructions on how you yourself could make this is as follows:
 ## Bill of Materials (BOM)
 
 | Item | Supplier / Source | Cost (USD) | Link |
-| :--- | :--- | :--- | :--- |
+| :  | :  | :  | :  |
 | PCB Manufacturing | ZBOTIC | $14.00 | [Website](https://zbotic.in) |
 | 100nF Capacitor | Friend | Free | N/A |
 | NXP NT3H2111W0FT1X Chip | Mouser India | $1.38 | [Product Page](https://www.mouser.in/en/ProductDetail/NXP-Semiconductors/NT3H2111W0FT1X?qs=5ptrxOxu%252BRZClHKQbf4S6Q==) |
@@ -145,7 +145,7 @@ Well, for the instructions on how you yourself could make this is as follows:
 | 3D Case | Printing Legion | $3.00 | N/A |
 | **Total** | | **$33.24** | |
 
----
+ 
 
 ## Credits
 
@@ -153,6 +153,6 @@ Well, for the instructions on how you yourself could make this is as follows:
 - ***zbotic.in*** - Will be using to manufacture the PCB
 - **[Hacker Card by Dhairya](https://github.com/DhairyaAPImaster/The-Hacker-Card)** - Readme template
 
----
+ 
 
 **Thanks for checking out my project!**
