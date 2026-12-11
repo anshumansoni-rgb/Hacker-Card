@@ -7,7 +7,9 @@
 
 **Onshape Source:** [View 3D Model](https://cad.onshape.com/documents/5d954739c580830dd378c5d3/w/4db0d4aec6a6ace362a38c9a/e/05b9956443abda6b036d8768)
 
+**OSHWLAB link ->  https://oshwlab.com/team_wkvidrqp/project_omrabniu**
 
+**EASYEDA LINK -> https://pro.easyeda.com/editor#id=a2cf6d81f0d3412fb37d1d04aea63927**
 
 
 ## About
