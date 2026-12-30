@@ -95,11 +95,11 @@ Well, for the instructions on how you yourself could make this is as follows:
 <table>
   <tr>
     <td width="50%" align="center" valign="middle">
-      <img src="https://github.com/user-attachments/assets/2b7cbc7c-99e1-47fc-ad5c-d6d311b480f8" alt="PCB Design 1" height="240" />
+      <img src="https://cdn.hackclub.com/01a2c739-2e86-7882-88a1-851e26c029a6/image.png" alt="PCB Design 1" height="240" />
       <br /><sub><b>PCB Design 1</b></sub>
     </td>
     <td width="50%" align="center" valign="middle">
-      <img src="https://github.com/user-attachments/assets/3b7572b9-193d-4a2b-89e9-c3592a6b7cad" alt="PCB Design 3" height="240" />
+      <img src="https://cdn.hackclub.com/01a2c738-96b5-7e73-a7f8-c91a64680116/image.png" alt="PCB Design 3" height="240" />
       <br /><sub><b>PCB Design 3</b></sub>
     </td>
   </tr>
@@ -110,11 +110,11 @@ Well, for the instructions on how you yourself could make this is as follows:
 <table>
   <tr>
     <td width="50%" align="center" valign="middle">
-      <img src="https://github.com/user-attachments/assets/2f9b655d-bde3-4d07-af9a-ec08a26f5a39" alt="3D Design 1" height="240" />
+      <img src="https://cdn.hackclub.com/01a2c738-d3b4-790f-8276-32f561c23301/image.png" alt="3D Design 1" height="240" />
       <br /><sub><b>3D Design 1</b></sub>
     </td>
     <td width="50%" align="center" valign="middle">
-      <img src="https://github.com/user-attachments/assets/b7985f87-1dc0-4b5c-a754-8cbc2526dd81" alt="3D Design 2" height="240" />
+      <img src="https://cdn.hackclub.com/01a2c738-faf9-7609-8e94-a66198b7b3a9/image.png" alt="3D Design 2" height="240" />
       <br /><sub><b>3D Design 2</b></sub>
     </td>
   </tr>
@@ -135,6 +135,8 @@ Well, for the instructions on how you yourself could make this is as follows:
   </tr>
 </table>
 
+
+
 ## Bill of Materials (BOM)
 
 | Item | Supplier / Source | Cost (USD) | Link |
@@ -142,10 +144,12 @@ Well, for the instructions on how you yourself could make this is as follows:
 | PCB Manufacturing | ZBOTIC | $14.00 | [Website](https://zbotic.in) |
 | 100nF Capacitor | Friend | Free | N/A |
 | NXP NT3H2111W0FT1X Chip | Mouser India | $1.38 | [Product Page](https://www.mouser.in/en/ProductDetail/NXP-Semiconductors/NT3H2111W0FT1X?qs=5ptrxOxu%252BRZClHKQbf4S6Q==) |
+| LTST-C170KRKT LED | Mouser India | $0.19 | [Product Page](https://www.mouser.in/en/ProductDetail/LITEON/LTST-C170KRKT?qs=NUb82WqeCyrVOID%2Fxt4rgA%3D%3D) |
+| 220 Ohm Resistor (RC0805FR-07220RL) | Robu.in | $0.11 | [Product Page](https://robu.in/product/rc0805fr-07220rlyageores-smd-220-ohm-5-1-2w-0805/) |
 | Shipping | Mouser + ZBOTIC + Printing Legion | $15.84 | N/A |
 | Acrylic Side Panel | Amazon | $2.02 | [Product Page](https://www.amazon.in/NEILL-Acrylic-Sheet-transparent-inches/dp/B0CRL2472S) |
 | 3D Case | Printing Legion | $3.00 | N/A |
-| **Total** | | **$36.24** | |
+| **Total** | | **$36.54** | |
  
 
 ## Credits
