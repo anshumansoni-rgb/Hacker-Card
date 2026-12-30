@@ -24,7 +24,7 @@ I wanted to create a payment card that redirects people to my payment details by
 
 I feel like this is a pretty cool project. Imagine saying, "*I BUILT AN NFC CARD MYSELF*". Yes, that does sound cool, until you learn how to build one and everything starts feeling easy. It's all about the first step, in my opinion.
 
-<img width="840" height="515" alt="image" src="https://github.com/user-attachments/assets/8a84bb83-5691-4f41-849c-2c26f91cdf97" />
+<img width="840" height="515" alt="image" src="https://cdn.hackclub.com/01a2c738-96b5-7e73-a7f8-c91a64680116/image.png" />
 
 ***Designing of the Card***
 
@@ -34,7 +34,7 @@ I used EasyEDA to design the PCB layout and schematic diagram, along with Onshap
 
 The schematic diagram shows how the components connect and which parts are used, while the PCB layout tells manufacturers where to place each component.
 
-<img width="1347" height="787" alt="image" src="https://github.com/user-attachments/assets/cb513c4f-1668-498a-8242-fce8f0faf3a3" />
+<img width="1347" height="787" alt="image" src="https://cdn.hackclub.com/01a2c738-d3b4-790f-8276-32f561c23301/image.png" />
 
 
 ***Working Theory***
